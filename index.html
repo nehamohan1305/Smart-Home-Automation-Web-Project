@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Home Automation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Home Automation System</h1>
+        <p>Monitor and Control Smart Devices</p>
+    </header>
+
+    <div class="container">
+
+        <div class="device-card">
+            <h2>Living Room Light</h2>
+            <p id="light-status">Status: OFF</p>
+            <button onclick="turnOnLight()">Turn ON</button>
+            <button onclick="turnOffLight()">Turn OFF</button>
+        </div>
+
+        <div class="device-card">
+            <h2>Fan</h2>
+            <p id="fan-status">Status: OFF</p>
+            <button onclick="turnOnFan()">Turn ON</button>
+            <button onclick="turnOffFan()">Turn OFF</button>
+        </div>
+
+        <div class="device-card">
+            <h2>Air Conditioner</h2>
+            <p id="ac-status">Status: OFF</p>
+            <button onclick="turnOnAC()">Turn ON</button>
+            <button onclick="turnOffAC()">Turn OFF</button>
+        </div>
+
+        <div class="device-card">
+            <h2>Temperature Monitor</h2>
+            <input type="number" id="temperature" placeholder="Enter Temperature">
+            <button onclick="checkTemperature()">Check</button>
+            <p id="temp-result"></p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
